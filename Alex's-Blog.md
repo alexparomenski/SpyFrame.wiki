@@ -1,5 +1,5 @@
 # Week 2:
-# Brief Overview/Introduction
+## Brief Overview/Introduction
 For this week I was tasked with creating a small demo of how a guard would potentially walk through the level. I also worked on creating a level and story outline. 
 ## Challenges 
 I had some difficulties figuring out the animation component and I'm still trying to figure out how to sequentially play animations (I will ask you in class). What I'm trying to achieve is for the guard to have a specialized path like is scene in the level outline (the path is shaped like an L), so I'm trying to emit another animation when the guard is around the corner which will move him in a different direction, but I have yet to figure out how to do that. 
