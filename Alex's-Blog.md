@@ -1,4 +1,4 @@
-# Week 2:
+# Week 2 Alexander Paromenskiy:
 ### Brief Overview/Introduction
 For this week I was tasked with creating a small demo of how a guard would potentially walk through the level. I also worked on creating a level and story outline. 
 ### Challenges 
