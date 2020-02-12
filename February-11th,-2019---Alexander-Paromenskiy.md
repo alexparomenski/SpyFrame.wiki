@@ -12,4 +12,5 @@ I was able to create a moving block which moves back and fourth in the L formati
 
 ### At least one piece of media (Images, video, and/or code snippets must be used when applicable).
 Image of the Guard model: https://imgur.com/t8ln0Px
+
 Guard motion path: https://gyazo.com/d8d47595d8926832824658e32682d16b
