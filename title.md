@@ -1,5 +1,5 @@
 ### Brief Overview/Introduction
-For this week I wanted to complete the player being caught functionality, so if the guard is near you then you have two seconds to get away or else you will lose. I imported the obj for the guard. 
+For this week I wanted to complete the player being caught functionality, so if the guard is near you then you have two seconds to get away or else you will lose. Additionally, I wanted to import the 3D object for the guard. 
 
 ### Challenges
 For some reason when I tried to import the OBJ and the MTL file I kept getting a black object, I looked it up online and lots of people were having a similar problem, but no one had the solution for this. 
