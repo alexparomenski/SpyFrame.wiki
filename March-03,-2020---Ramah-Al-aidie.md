@@ -11,3 +11,4 @@ I was able to successfully complete all the tasks!
 
 # Media
 ![](https://cdn.glitch.com/712c7087-6db1-4948-b3f1-0655e967c9d4%2Fmap.png?v=1583290276130)
+Gif for Guard added to scene - https://gyazo.com/e871028d5789090004cfabb53cce3e7b
